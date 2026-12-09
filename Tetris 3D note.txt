@@ -1,0 +1,10 @@
+Tetris 3D
+git ignore: library, logs, temp, UserSettings
+
+PB rotation I et O car centre de rotation n'est pas celui  de la pièce
+Sources: 
+https://www.youtube.com/watch?v=ODLzYI4d-J8
+
+https://tetris.fandom.com/wiki/Wall_kick?so=search
+
+https://tetris.fandom.com/wiki/SRS
